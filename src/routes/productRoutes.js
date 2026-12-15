@@ -3,12 +3,15 @@ import { Router } from "express";
 import ProductController from "../controllers/ProductController.js";
 import auth from "../middleware/auth.js";
 
-const router = Router();
+const productRouter = Router();
+productRouter.post("/courses" , ProductController.CreateProduct)
+productRouter.get("/courses", ProductController.GetAll)
+productRouter.get("/courses/:id", ProductController.GetAll)
+productRouter.delete("/courses/:id", ProductController.Delete)
+productRouter.patch("/courses/:id", ProductController.editProduct)
 
-router.get("/" , ProductController.GetAll)
-router.post("/create", auth.authUser ,  ProductController.Create);
-router.patch("/edit/:id" ,auth.authUser , ProductController.editProduct)
-router.delete("/delete/:id" , auth.authUser, ProductController.Delete)
+
+export default productRouter;
+ 
 
 
-export default router;

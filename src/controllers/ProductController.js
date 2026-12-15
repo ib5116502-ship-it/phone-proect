@@ -10,7 +10,7 @@ class ProductController {
       res.status(404).json("Ошибка при получении товаров: " + err);
     }
   }
-  async Create(req, res) {
+  async CreateProduct(req, res) {
     try {
       let filesPath = [];
 
@@ -27,32 +27,13 @@ class ProductController {
         }
       }
 
-      const {
-        brand,
-        model,
-        title,
-        description,
-        price,
-        quantity,
-        storage,
-        color,
-        screen,
-        camera,
-        battery,
-        os,
-        cpu,
-        ram,
-      } = req.body;
+      const { title, description, price, level, images, author } = req.body;
       const product = await Product.create({
-        brand,
-        model,
         title,
         description,
         price,
-        quantity,
-        storage,
-        color,
-        specs: { screen, camera, battery, os, cpu, ram },
+        level,
+
         images: filesPath,
         author: {
           id: req.user._id,
@@ -70,39 +51,16 @@ class ProductController {
   async editProduct(req, res) {
     try {
       const { id } = req.params;
-      const {
-        brand,
-        model,
-        title,
-        description,
-        price,
-        quantity,
-        storage,
-        color,
-        screen,
-        camera,
-        battery,
-        os,
-        cpu,
-        ram,
-      } = req.body;
+      const { title, description, price, level, images, author } = req.body;
       const product = await Product.findByIdAndUpdate(
         id,
         {
-          brand,
-          model,
           title,
           description,
           price,
-          quantity,
-          storage,
-          color,
-          screen,
-          camera,
-          battery,
-          os,
-          cpu,
-          ram,
+          level,
+          images,
+          author,
         },
         { new: true }
       );

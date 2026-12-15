@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Магазин телефонов — премиум</title>
-<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600&family=Unbounded:wght@500;800&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<title>Магазин телефонов</title>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600&family=Unbounded:wght@500;800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f3f4fa;--card:#fff;--ink:#121230;--mute:#6b6d8a;--blue:#4b3df5;--sun:#ffcf4a;--line:#e3e4f1;--shade:#2a237022}
 @media(prefers-color-scheme:dark){:root{--bg:#0d0c22;--card:#19183a;--ink:#f2f1ff;--mute:#a4a3c9;--line:#2d2b58;--shade:#0008;color-scheme:dark}}
@@ -96,72 +96,31 @@ dl>*{animation:up2 .4s both}
 dialog{overflow-x:hidden}
 img{max-width:100%}
 
-/* ===== строгий премиум-стиль ===== */
-:root{--bg:#0e0f11;--card:#16171a;--ink:#ece8df;--mute:#8d8a82;--blue:#c8a96a;--sun:#c8a96a;--line:#2a2c31;--shade:#0000;--gold:#c8a96a;color-scheme:dark}
-body{background:var(--bg);color:var(--ink)}
-h1,h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500}
-h3,.price,.logo{font-family:Onest,system-ui,sans-serif}
-button{background:transparent;color:var(--ink);border:1px solid #44464d;border-radius:3px;padding:12px 22px;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
-button:not(:disabled):hover{translate:0 -1px;border-color:var(--gold);color:var(--gold)}
-button:not(:disabled):active{scale:.98}
-.main,.sun{background:var(--gold);color:#14110a;border-color:var(--gold)}
-.main:hover,.sun:hover{background:#d9bd82!important;color:#14110a!important;box-shadow:none}
-.sun::after{display:none}
-.bad{background:#8c2f2f;color:#fff;border-color:#8c2f2f}.bad:hover{color:#fff!important}
-.top{background:radial-gradient(900px circle at 82% -10%,#2b2619,transparent 62%),var(--bg);color:var(--ink);border-radius:0;border-bottom:1px solid var(--line)}
-.top::before{display:none}
-.top::after{background:radial-gradient(560px circle at var(--px,70%) var(--py,50%),#c8a96a12,transparent 60%)}
-.top button:not(.sun){background:transparent;color:var(--ink);border:1px solid #44464d}
-.top button:not(.sun):hover{color:var(--gold);border-color:var(--gold)}
-.logo{letter-spacing:.32em;text-transform:uppercase;font-size:.78rem;font-weight:600;text-shadow:none}
-#who{color:var(--mute);font-size:.9rem;margin-right:6px}
-.hero{padding-block:72px 84px}
-.hero>div:first-child::before{content:"Каталог смартфонов";display:block;letter-spacing:.3em;text-transform:uppercase;font-size:.74rem;color:var(--gold);margin-bottom:24px}
-h1{font-size:clamp(2.7rem,6vw,5.2rem);line-height:1.02;letter-spacing:-.01em;max-width:13ch;color:var(--ink);background:none;filter:none;-webkit-background-clip:border-box;background-clip:border-box}
-.hero p{color:var(--mute);font-size:1rem}
-.hero a{background:var(--gold);color:#14110a;border-radius:3px;padding:15px 30px;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
-.hero a:hover{box-shadow:none;background:#d9bd82}
-.fan i{border:4px solid #4a4c53;box-shadow:0 40px 70px #000b,inset 0 0 0 5px #07070a}
-.fan i:nth-child(1){background:linear-gradient(160deg,#343740,#0f1013)}
-.fan i:nth-child(2){border-color:#8a7650;background:linear-gradient(160deg,#d3b676,#5e4a28 75%);box-shadow:0 40px 70px #000b,inset 0 0 0 5px #07070a}
-.fan i:nth-child(3){border-color:#4a4c53;background:linear-gradient(160deg,#565963,#1b1c21)}
-.fan:hover i{filter:none}
-.filters{background:#0e0f11eb;border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:none;padding:14px 0;top:0;margin-top:40px}
-input,select,textarea{background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:3px}
-.filters input,.filters select{border-radius:3px}
-input:focus,select:focus,textarea:focus,.filters input:focus{outline:0;border-color:var(--gold);box-shadow:none}
-select option{background:#16171a}
-.chips{padding:24px 0 14px}
-.chips button{background:transparent;color:var(--mute);border:1px solid var(--line)}
-.chips [aria-pressed=true]{background:#c8a96a14;color:var(--gold);border-color:var(--gold);scale:1}
-.grid{gap:28px}
-.item{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:0 0 22px;box-shadow:none;transform:none;overflow:hidden}
-.item>:not(.pic){margin-inline:20px}
-.item:hover{translate:0 -5px;border-color:#c8a96a66;box-shadow:0 26px 50px #000a}
-.pic{border-radius:0;margin-bottom:12px;background:#fff}
-.item h3{font-weight:500;font-size:1rem;letter-spacing:0}
-.price{font-weight:500;font-size:1.2rem;color:var(--ink);text-shadow:none;margin-block:8px 4px}
-.item:hover .price{color:var(--gold)}
-.mute{color:var(--mute)}
-.sk{border-radius:4px;background:linear-gradient(100deg,var(--card) 30%,#1f2125 50%,var(--card) 70%) 0 0/300% 100%}
-dialog{background:#121316;color:var(--ink);border:1px solid var(--line);border-radius:6px;box-shadow:0 50px 120px #000}
-dialog::backdrop{background:#050506d9;backdrop-filter:blur(6px)}
-dialog h2{font-size:2rem;line-height:1.1}
-.x{padding:8px 14px;border-radius:3px}
-.two .pic{border:0;border-radius:3px}
-.thumbs img{border-radius:3px;border:1px solid var(--line)}
-dt{color:var(--mute);text-transform:uppercase;font-size:.72rem;letter-spacing:.12em;padding-top:12px}
-dd{color:var(--ink)}dt,dd{border-bottom:1px solid var(--line)}
-#toast{background:var(--ink);color:#0e0f11;border-radius:3px;box-shadow:0 14px 40px #000a;font-size:.9rem}
-.err{color:#e07a7a}
-@supports(animation-timeline:scroll()){body::before{background:var(--gold);height:2px;box-shadow:none}}
+/* ===== чат ===== */
+#chatBtn{position:fixed;right:20px;bottom:20px;z-index:40;box-shadow:0 10px 30px #0006}
+#chatBadge{display:inline-grid;place-items:center;min-width:20px;height:20px;margin-left:8px;padding:0 6px;border-radius:99px;background:#e0524d;color:#fff;font-size:.75rem;letter-spacing:0}
+#chat{position:fixed;right:20px;bottom:84px;z-index:40;width:min(370px,calc(100vw - 40px));height:min(540px,70dvh);display:flex;flex-direction:column;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 28px 70px #0008;animation:up2 .25s both}
+#chat[hidden]{display:none}
+#chatBadge[hidden]{display:none}
+#chat header{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line);font-weight:600}
+#chat header b{margin-right:auto}
+#dot{width:9px;height:9px;border-radius:50%;background:#e0524d}#dot.on{background:#3ddc84;box-shadow:0 0 10px #3ddc84aa}
+#chat header button{padding:4px 10px;box-shadow:none}
+#msgs{flex:1;overflow-y:auto;list-style:none;padding:14px;display:flex;flex-direction:column;gap:10px}
+#msgs .empty{margin:auto;color:var(--mute);text-align:center;font-size:.9rem}
+#msgs .m{max-width:84%;padding:8px 12px;border-radius:16px;background:var(--bg);border:1px solid var(--line);align-self:flex-start;overflow-wrap:anywhere;animation:up2 .25s both}
+#msgs .m.me{align-self:flex-end;border-color:var(--blue);background:color-mix(in srgb,var(--blue) 18%,var(--card))}
+#msgs .m small{display:flex;gap:10px;justify-content:space-between;color:var(--mute);font-size:.72rem;margin-bottom:2px}
+#chat form{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line);margin:0}
+#chat form input{flex:1;min-width:0}
+#chat form button{padding:10px 16px}
 </style>
 </head>
 <body>
 <div class="top">
   <nav class="wrap"><span class="logo">Магазин телефонов</span><span id="who"></span><button id="add" class="sun" hidden>Добавить товар</button><button id="auth">Войти</button></nav>
   <header class="wrap hero">
-    <div><h1>Технологии, в которых нет лишнего</h1><p id="count"></p><a href="#catalog">Смотреть каталог</a></div>
+    <div><h1>Телефон, который хочется достать из кармана</h1><p id="count"></p><a href="#catalog">Смотреть каталог</a></div>
     <div class="fan" aria-hidden="true"><i></i><i></i><i></i></div>
   </header>
 </div>
@@ -174,8 +133,15 @@ dd{color:var(--ink)}dt,dd{border-bottom:1px solid var(--line)}
   <div class="chips" id="chips" aria-label="Бренды"></div>
   <div class="grid" id="grid"><p>Загружаем каталог…</p></div>
 </main>
+<button id="chatBtn" class="main" aria-expanded="false" aria-controls="chat">Чат<span id="chatBadge" hidden>0</span></button>
+<section id="chat" hidden aria-label="Онлайн-чат">
+  <header><span id="dot"></span><b>Онлайн-чат</b><span class="mute" id="chatState">нет связи</span><button id="chatClose" aria-label="Закрыть чат">✕</button></header>
+  <ul id="msgs" aria-live="polite"><li class="empty">Сообщений пока нет.<br>Напишите первым.</li></ul>
+  <form id="chatForm"><input id="chatText" maxlength="500" placeholder="Сообщение…" aria-label="Сообщение" autocomplete="off"><button class="main" aria-label="Отправить">Отправить</button></form>
+</section>
 <dialog id="dlg"></dialog>
 <div id="toast" popover="manual"></div>
+<script src="/socket.io/socket.io.js"></script>
 <script>
 const CUR='₽';
 const $=s=>document.querySelector(s);
@@ -288,8 +254,8 @@ $('#grid').onclick=e=>{const el=e.target.closest('.item');if(el)show(items.find(
 ['q','sort'].forEach(i=>$('#'+i).oninput=draw);
 if(token)api('user/getmy').then(u=>setUser(u)).catch(()=>setUser(null,null));
 function countTo(el,n){const t0=performance.now();(function f(t){const k=Math.min(1,(t-t0)/900);el.textContent='Моделей в каталоге: '+Math.round(n*(1-(1-k)**3));if(k<1)requestAnimationFrame(f)})(t0)}
-const io='IntersectionObserver'in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08}):null;
-new MutationObserver(()=>$('#grid').querySelectorAll('.item:not(.in)').forEach(el=>io?io.observe(el):el.classList.add('in'))).observe($('#grid'),{childList:true});
+const revealIO='IntersectionObserver'in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');revealIO.unobserve(e.target)}}),{threshold:.08}):null;
+new MutationObserver(()=>$('#grid').querySelectorAll('.item:not(.in)').forEach(el=>revealIO?revealIO.observe(el):el.classList.add('in'))).observe($('#grid'),{childList:true});
 const top_=$('.top');
 top_.addEventListener('pointermove',e=>{const r=top_.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
   top_.style.setProperty('--mx',(x*2-1).toFixed(2));top_.style.setProperty('--my',(y*2-1).toFixed(2));
@@ -302,6 +268,38 @@ $('#grid').addEventListener('pointermove',e=>{
   const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
   el.style.setProperty('--ry',(x*10).toFixed(1)+'deg');el.style.setProperty('--rx',(-y*10).toFixed(1)+'deg')});
 $('#grid').addEventListener('pointerleave',()=>{rst(last);last=null});
+/* ===== чат (socket.io) ===== */
+(function(){
+  const box=$('#chat'),list=$('#msgs'),badge=$('#chatBadge');let unread=0,sock=null;
+  function status(on){$('#dot').classList.toggle('on',on);$('#chatState').textContent=on?'онлайн':'нет связи'}
+  function setOpen(v){box.hidden=!v;$('#chatBtn').setAttribute('aria-expanded',v);if(v){unread=0;badge.hidden=true;list.scrollTop=list.scrollHeight;$('#chatText').focus()}}
+  $('#chatBtn').onclick=()=>setOpen(box.hidden);$('#chatClose').onclick=()=>setOpen(false);
+  function add(m,mine){
+    list.querySelector('.empty')?.remove();
+    const li=document.createElement('li');li.className='m'+(mine?' me':'');
+    const head=document.createElement('small'),n=document.createElement('b'),t=document.createElement('span'),body=document.createElement('div');
+    n.textContent=String(m.name||'Гость').slice(0,30);
+    t.textContent=new Date(Number(m.time)||Date.now()).toLocaleTimeString('ru-RU',{hour:'2-digit',minute:'2-digit'});
+    body.textContent=m.text.slice(0,500);
+    head.append(n,t);li.append(head,body);list.append(li);
+    while(list.children.length>200)list.firstChild.remove();
+    list.scrollTop=list.scrollHeight;
+    if(box.hidden&&!mine){badge.textContent=++unread>99?'99+':unread;badge.hidden=false}
+  }
+  if(typeof window.io!=='function'){status(false);$('#chatState').textContent='сервер чата недоступен'}
+  else{
+    sock=window.io();
+    sock.on('connect',()=>status(true));sock.on('disconnect',()=>status(false));
+    sock.on('Чат Сообщений',m=>{if(m&&typeof m.text==='string'&&m.text.trim())add(m,m.from===sock.id)});
+  }
+  $('#chatForm').onsubmit=e=>{
+    e.preventDefault();
+    const inp=$('#chatText'),text=inp.value.trim();
+    if(!text||!sock||!sock.connected){if(sock&&!sock.connected)toast('Нет связи с чатом');return}
+    sock.emit('Чат',{from:sock.id,name:user?user.firstName:'Гость '+sock.id.slice(0,4),text:text.slice(0,500),time:Date.now()});
+    inp.value='';
+  };
+})();
 load();
 </script>
 </body>
